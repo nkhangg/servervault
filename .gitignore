@@ -1,0 +1,21 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+# SQLite DB (nếu để trong project)
+*.db
+*.sqlite
+
+# Credentials & secrets
+.env
+.env.*
+
+# Editor
+.vscode/settings.json
+.idea/
+
+# Outdated planning docs
+ServerVault-Plan.md
